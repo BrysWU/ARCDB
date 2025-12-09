@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arc Raiders — Items</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="logo">Arc Raiders — Items</h1>
+      <div class="controls">
+        <input id="search" placeholder="Search items (name, description)" />
+        <a class="repo-link" href="https://github.com/RaidTheory/arcraiders-data/tree/main/items" target="_blank" rel="noreferrer">Original items repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="info" class="info">Loading items…</div>
+    <div id="grid" class="grid" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>Data: RaidTheory/arcraiders-data — items/ and images/ included in this repository.</small>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content" role="document">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

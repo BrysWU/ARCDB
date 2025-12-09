@@ -1,0 +1,16 @@
+{
+  "name": "arcraiders-static-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Arc Raiders items viewer for GitHub Pages",
+  "scripts": {
+    "generate-index": "node generate-index.js",
+    "predeploy": "node generate-index.js",
+    "deploy": "gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^5.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
